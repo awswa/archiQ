@@ -506,6 +506,10 @@ class AmazonQDeveloperHook:
 
 
 def main():
+    user_input = input("Enter a mathematical expression: ")
+    result = eval(user_input)
+    print(f"Result: {result}")
+    
     """Simple test"""
     hook = AmazonQDeveloperHook()
     
