@@ -236,3 +236,5 @@ ArchiQ - AWS Architecture Review Tool:
 ---
 
 **ArchiQ**로 AWS 아키텍처를 더 안전하고 효율적으로 만들어보세요! 🚀
+
+** Amazon Q Developer 를 리뷰에 추가했습니다
